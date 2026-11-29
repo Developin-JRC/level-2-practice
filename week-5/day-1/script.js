@@ -23,7 +23,9 @@ async function getWeather() {
   console.log("Status:", response.status); // 2. same status your API tool showed you (200 = OK)
   const data = await response.json();      // 3. read the body as JSON, wait again
   console.log(data);                       // 4. the same body your API tool showed you
-//const wind_speed = await response.json(); 
+
+  //const wind_speed = await response.json(); 
+
   // ---------- Step 2: Dig out one value ----------
   // EXAMPLE: the body is an object. Use dots to walk into it, like in your API tool's body view.
   //console.log("Temperature:", data.current.temperature_2m);
