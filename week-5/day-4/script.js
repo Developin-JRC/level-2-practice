@@ -7,7 +7,7 @@ async function loadRecipe(){
   
   statusText.textContent = "Loading...";
 
-  await fetch(url);
+  await fetch(url);                            
   const recipe = await Response.json();
   statusText.textContent = ""; //clear the old recipe first
 
@@ -53,7 +53,7 @@ async function loadRecipe(){
 // The request takes a moment. Tell the user something is happening.
 // At "Step 2 goes here", add:
 //   statusText.textContent = "Loading...";
-// Then, right after the line  const recipe = await response.json();  add:
+// Then, right after the line  const recipe = await response.json();  add: 
 //   statusText.textContent = "";
 // Check: in DevTools → Network, set "No throttling" to "Slow 4G". Click. You see "Loading...".
 
