@@ -99,28 +99,34 @@ async function searchCharacters() {
   const url = `https://rickandmortyapi.com/api/character/?name=${searchBox.value}`;
 
   // ---------- Step 1 goes here: clear old results + LOADING ----------
-
+  statusText.textContent = "Searching... ";
+  results.textContent = "";
   const response = await fetch(url);
 
   // ---------- Step 3 goes here: EMPTY (it must come BEFORE Step 2's check) ----------
-
+  
   // ---------- Step 2 goes here: ERROR check ----------
 
   const data = await response.json();
   console.log(data);
 
   // Step 1: #2 - Take the Searching... message away so it isn't there after you get your results
-
-  // SUCCESS: one list item per character
-  data.results.forEach(function (character) {
+    // SUCCESS: one list item per character
+    data.results.forEach(function (character) {
     const item = document.createElement("li");
     item.className = "list-group-item";
     item.textContent = `${character.name} (${character.species}, ${character.status})`;
     results.appendChild(item);
   });
+  
+  statusText.textContent = "";
 }
 
 searchButton.addEventListener("click", searchCharacters);
+/* return to attempt: search using Enter key also
+if ("event.key" === "Enter") {
+searchBox.addEventListener( "keydown", searchCharacters);
+}  */
 
 // ---------- Step 1: clear old results, and show LOADING ----------
 // Search "rick", then "summer". The Ricks are still there! And there's no sign

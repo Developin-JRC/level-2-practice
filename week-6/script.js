@@ -57,6 +57,7 @@ async function searchCharacters() {
     item.textContent = `${character.name} (${character.species}, ${character.status})`;
     results.appendChild(item);
   });
+  
 } catch(error) {
     console.log(error); //shows the real reason in the console
     statusText.textContent = "Can't reach the Rick and Morty Server. Check your internet and try again.";
