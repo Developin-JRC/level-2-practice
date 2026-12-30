@@ -1,4 +1,4 @@
-// Week 6 Day 1 — Character Search: every request has 4 outcomes
+Week 6 Day 1 — Character Search: every request has 4 outcomes
 // The characters come from the Rick and Morty API (free, no key): https://rickandmortyapi.com/documentation
 // This page WORKS when everything goes right. Your job: make it work when things go wrong.
 //

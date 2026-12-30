@@ -88,7 +88,6 @@ searchButton.addEventListener("click", searchCharacters);
 //   4. SUCCESS:   results!                         → the list
 //
 // Open index.html with Live Server and try a search first.
-
 const searchBox = document.getElementById("search-box");
 const searchButton = document.getElementById("search-btn");
 const statusText = document.getElementById("status");
